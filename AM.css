@@ -1,0 +1,177 @@
+/* --- الكود الأساسي بتاعك (مع بعض الإصلاحات الخفيفة) --- */
+body {
+    margin: 0;
+    font-family: 'roboto', sans-serif;
+}
+
+.AMDE {
+    background-color: rgb(0, 2, 20);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+}
+
+.logo {
+    width: 250px;
+}
+
+.AM a {
+    color: rgb(255, 208, 121);
+    padding: 0 15px;
+    text-decoration: none;
+    border-radius: 5px 15px;
+}
+
+.AM a:hover {
+    background-color: rgba(255, 255, 255, 0.562);
+}
+
+.AM button {
+    background-color: rgb(255, 255, 255);
+    padding: 5px 15px;
+    color: rgb(160, 91, 0);
+    border: none;
+}
+
+.AM button:hover {
+    background-color: rgba(255, 208, 121, 0.712);
+}
+
+.landing-page {
+    background-color: rgb(0, 2, 20);
+    display: flex;
+    flex-direction: row;
+    /* تم التعديل هنا ليكون أفقي في الكمبيوتر ورأسي في الهاتف */
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 50px;
+    color: rgb(255, 255, 255);
+    border-radius: 0 0 50px 50px;
+}
+
+/* تم دمج وتصليح الـ p الخاص بالـ landing page */
+.landing-page p {
+    font-size: 24px;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+.landing-page-left-section {
+    width: 100%;
+    max-width: 500px;
+}
+
+.landing-page video {
+    border-radius: 20px;
+    max-width: 100%;
+    /* عشان الفيديو مايطلعش برة الشاشة */
+    height: auto;
+}
+
+.trending-games {
+    display: rtl;
+    text-align: right;
+    padding: 25px 50px;
+    color: rgb(31, 0, 0);
+    font-size: 30px;
+}
+
+.trending-games img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 20px;
+    height: auto;
+}
+
+.coco {
+    padding: 25px 50px;
+    color: rgb(8, 36, 0);
+    font-size: 30px;
+}
+
+.bfbfb {
+    color: rgb(0, 4, 29);
+    font-size: 30px;
+    text-align: center;
+}
+
+
+/* ======================================================== */
+/* --- الجزء الجديد الخاص بالتلفونات (Responsive Design) --- */
+/* ======================================================== */
+
+@media (max-width: 768px) {
+
+    /* تقليل الحشو الجانبي عشان الشاشة صغيرة */
+    .AMDE,
+    .landing-page,
+    .trending-games,
+    .coco {
+        padding: 20px 20px;
+    }
+
+    /* تحويل الهيدر لرأسي عشان العناصر ماتدخلش في بعضها */
+    .AMDE {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        width: 180px;
+        /* تصغير اللوجو قليلاً */
+    }
+
+    .AM {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .AM a {
+        padding: 5px 10px;
+        font-size: 14px;
+    }
+
+    /* تحويل صفحة الهبوط لتكون مكدسة رأسيًا */
+    .landing-page {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        border-radius: 0 0 30px 30px;
+        /* تقليل الانحناء */
+    }
+
+    .landing-page-left-section {
+        width: 100%;
+    }
+
+    .landing-page p {
+        font-size: 18px;
+        /* تصغير حجم الخط ليناسب الهاتف */
+        margin-bottom: 20px;
+    }
+
+    .landing-page video {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    /* ضبط العناوين والصور في الألعاب التريند */
+    .trending-games {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .trending-games img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .coco,
+    .bfbfb {
+        font-size: 22px;
+        text-align: center;
+    }
+}
